@@ -1,0 +1,112 @@
+[
+  {
+    "id": "opp-001",
+    "title": "Global Climate Innovation Grant",
+    "type": "Grant",
+    "location": "Remote",
+    "country": "Germany",
+    "deadline": "2026-09-15T23:59:59Z",
+    "fundingStatus": "Fully Funded",
+    "image": "https://images.unsplash.com/photo-1500382017468-9049fed747ef?w=800&q=80",
+    "organization": "European Climate Foundation"
+  },
+  {
+    "id": "opp-002",
+    "title": "Youth Leadership Training Program",
+    "type": "Training",
+    "location": "On-site",
+    "country": "Jordan",
+    "deadline": "2026-08-01T23:59:59Z",
+    "fundingStatus": "Partially Funded",
+    "image": "https://images.unsplash.com/photo-1523580494863-6f3031224c94?w=800&q=80",
+    "organization": "UN Youth Initiative"
+  },
+  {
+    "id": "opp-003",
+    "title": "AI for Good Hackathon",
+    "type": "Competition",
+    "location": "Hybrid",
+    "country": "United States",
+    "deadline": "2026-07-20T23:59:59Z",
+    "fundingStatus": "Fully Funded",
+    "image": "https://images.unsplash.com/photo-1518770660439-4636190af475?w=800&q=80",
+    "organization": "MIT Media Lab"
+  },
+  {
+    "id": "opp-004",
+    "title": "Women in Tech Scholarship",
+    "type": "Grant",
+    "location": "Remote",
+    "country": "United Kingdom",
+    "deadline": "2026-10-30T23:59:59Z",
+    "fundingStatus": "Fully Funded",
+    "image": "https://images.unsplash.com/photo-1573164713988-8665fc963095?w=800&q=80",
+    "organization": "TechHer Foundation"
+  },
+  {
+    "id": "opp-005",
+    "title": "Sustainable Agriculture Workshop",
+    "type": "Training",
+    "location": "On-site",
+    "country": "Kenya",
+    "deadline": "2026-07-05T23:59:59Z",
+    "fundingStatus": "Unfunded",
+    "image": "https://images.unsplash.com/photo-1500595046743-cd271d694d30?w=800&q=80",
+    "organization": "AgriFuture"
+  },
+  {
+    "id": "opp-006",
+    "title": "Global Startup Pitch Competition",
+    "type": "Competition",
+    "location": "On-site",
+    "country": "Singapore",
+    "deadline": "2026-11-12T23:59:59Z",
+    "fundingStatus": "Partially Funded",
+    "image": "https://images.unsplash.com/photo-1556761175-5973dc0f32e7?w=800&q=80",
+    "organization": "Startup SG"
+  },
+  {
+    "id": "opp-007",
+    "title": "Arabic Literature Translation Fellowship",
+    "type": "Grant",
+    "location": "Remote",
+    "country": "Egypt",
+    "deadline": "2026-09-01T23:59:59Z",
+    "fundingStatus": "Fully Funded",
+    "image": "https://images.unsplash.com/photo-1524995997946-a1c2e315a42f?w=800&q=80",
+    "organization": "Arab Cultural Council"
+  },
+  {
+    "id": "opp-008",
+    "title": "Renewable Energy Bootcamp",
+    "type": "Training",
+    "location": "Hybrid",
+    "country": "Morocco",
+    "deadline": "2026-08-22T23:59:59Z",
+    "fundingStatus": "Partially Funded",
+    "image": "https://images.unsplash.com/photo-1509391366360-2e959784a276?w=800&q=80",
+    "organization": "MENA Energy Hub"
+  },
+  {
+    "id": "opp-009",
+    "title": "Open Source Contribution Challenge",
+    "type": "Competition",
+    "location": "Remote",
+    "country": "Canada",
+    "deadline": "2026-07-30T23:59:59Z",
+    "fundingStatus": "Unfunded",
+    "image": "https://images.unsplash.com/photo-1517694712202-14dd9538aa97?w=800&q=80",
+    "organization": "DevCollective"
+  },
+  {
+    "id": "opp-010",
+    "title": "Public Health Research Grant",
+    "type": "Grant",
+    "location": "On-site",
+    "country": "United Arab Emirates",
+    "deadline": "2026-12-01T23:59:59Z",
+    "fundingStatus": "Fully Funded",
+    "image": "https://images.unsplash.com/photo-1576091160550-2173dba999ef?w=800&q=80",
+    "organization": "Gulf Health Institute"
+  }
+]
