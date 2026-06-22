@@ -1,75 +1,64 @@
-# React + TypeScript + Vite
+# Foras Khadra — Opportunity
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+Discover grants, trainings, and competitions worldwide.
 
-Currently, two official plugins are available:
+**Technologies**
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+- **Framework:** `Vite` with `React` and `TypeScript`
+- **Styling:** `Tailwind CSS` (via `@tailwindcss/vite`)
+- **Internationalization:** `i18next` and `react-i18next`
+- **Icons:** `lucide-react` and `react-icons` (some icons replaced with inline SVGs)
+- **Utilities & UI:** `date-fns`, `clsx`, `class-variance-authority`, `tailwind-merge`, `radix-ui`, `shadcn`
+- **Animations:** `tw-animate-css` and `motion`
+- **Build & Tooling:** `vite`, `typescript`, `eslint`, `gh-pages` (deploy)
 
-## React Compiler
+**Prerequisites**
 
-The React Compiler is enabled on this template. See [this documentation](https://react.dev/learn/react-compiler) for more information.
+- Node.js installed (recommended: Node 16+)
+- `npm` available in your PATH
 
-Note: This will impact Vite dev & build performances.
+**Install dependencies**
 
-## Expanding the ESLint configuration
-
-If you are developing a production application, we recommend updating the configuration to enable type-aware lint rules:
-
-```js
-export default defineConfig([
-  globalIgnores(['dist']),
-  {
-    files: ['**/*.{ts,tsx}'],
-    extends: [
-      // Other configs...
-
-      // Remove tseslint.configs.recommended and replace with this
-      tseslint.configs.recommendedTypeChecked,
-      // Alternatively, use this for stricter rules
-      tseslint.configs.strictTypeChecked,
-      // Optionally, add this for stylistic rules
-      tseslint.configs.stylisticTypeChecked,
-
-      // Other configs...
-    ],
-    languageOptions: {
-      parserOptions: {
-        project: ['./tsconfig.node.json', './tsconfig.app.json'],
-        tsconfigRootDir: import.meta.dirname,
-      },
-      // other options...
-    },
-  },
-])
+```bash
+npm install
 ```
 
-You can also install [eslint-plugin-react-x](https://github.com/Rel1cx/eslint-react/tree/main/packages/plugins/eslint-plugin-react-x) and [eslint-plugin-react-dom](https://github.com/Rel1cx/eslint-react/tree/main/packages/plugins/eslint-plugin-react-dom) for React-specific lint rules:
+**Run development server**
 
-```js
-// eslint.config.js
-import reactX from 'eslint-plugin-react-x'
-import reactDom from 'eslint-plugin-react-dom'
-
-export default defineConfig([
-  globalIgnores(['dist']),
-  {
-    files: ['**/*.{ts,tsx}'],
-    extends: [
-      // Other configs...
-      // Enable lint rules for React
-      reactX.configs['recommended-typescript'],
-      // Enable lint rules for React DOM
-      reactDom.configs.recommended,
-    ],
-    languageOptions: {
-      parserOptions: {
-        project: ['./tsconfig.node.json', './tsconfig.app.json'],
-        tsconfigRootDir: import.meta.dirname,
-      },
-      // other options...
-    },
-  },
-])
+```bash
+npm run dev
 ```
+
+Open the local dev server URL shown in the terminal (usually `http://localhost:5173`).
+
+**Build for production**
+
+```bash
+npm run build
+```
+
+**Preview production build locally**
+
+```bash
+npm run preview
+```
+
+**Linting**
+
+```bash
+npm run lint
+```
+
+**Deploy**
+
+This project includes a `deploy` script that uses `gh-pages` to publish the `dist` directory.
+
+```bash
+npm run deploy
+```
+
+**Notes**
+
+- The site favicon is stored at `public/faviconV2.png`.
+- Translations live in `src/lib/i18n.ts` and the `src` tree uses `react-i18next` for localization.
+- If you run into issues, check your Node version and remove `node_modules` then reinstall.
